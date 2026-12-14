@@ -368,3 +368,13 @@
   - {id: 長野県諏訪市_屋外広告物_点検, 自治体: 長野県諏訪市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.suwa.lg.jp/soshiki/21/1294.html", メモ: "屋外広告物の点検は資格が必要になります。"}
   - {id: 長野県諏訪市_屋外広告物_概要, 自治体: 長野県諏訪市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.suwa.lg.jp/uploaded/attachment/50651.pdf", メモ: "諏訪市屋外広告物条例の概要"}
   - {id: 長野県諏訪市_屋外広告物_施行規則, 自治体: 長野県諏訪市, 区分: 屋外広告物, 種別: 規則, 最初の版で読む: true, url: "https://www.city.suwa.lg.jp/uploaded/attachment/1713.pdf", メモ: "諏訪市屋外広告物条例施行規則"}
+  # ---- 広島県呉市（呉市屋外広告物条例） ----
+  - {id: 広島県呉市_屋外広告物_ページ, 自治体: 広島県呉市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.kure.lg.jp/soshiki/49/okugaikoukokubutu.html", メモ: "屋外広告物"}
+  - {id: 広島県呉市_屋外広告物_マニュアル, 自治体: 広島県呉市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.kure.lg.jp/uploaded/life/181280_486027_misc.pdf", メモ: "呉市屋外広告物マニュアル"}
+  - {id: 広島県呉市_屋外広告物_更新の流れ, 自治体: 広島県呉市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.kure.lg.jp/uploaded/attachment/100861.pdf", メモ: "手続きの流れ（更新（継続）申請の場合）"}
+  - {id: 広島県呉市_屋外広告物_安全対策, 自治体: 広島県呉市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.kure.lg.jp/uploaded/life/181280_486034_misc.pdf", メモ: "屋外広告物の安全対策の強化について【概要】"}
+  # ---- 広島県尾道市（尾道市屋外広告物条例） ----
+  - {id: 広島県尾道市_屋外広告物_許可申請, 自治体: 広島県尾道市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.onomichi.hiroshima.jp/soshiki/33/1017.html", メモ: "屋外広告物の許可申請・届出について"}
+  - {id: 広島県尾道市_屋外広告物_安全点検, 自治体: 広島県尾道市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.onomichi.hiroshima.jp/soshiki/33/34447.html", メモ: "屋外広告物に関する有資格者による安全点検の義務化について"}
+  - {id: 広島県尾道市_屋外広告物_手数料, 自治体: 広島県尾道市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/56763.pdf", メモ: "屋外広告物許可申請手数料について"}
+  - {id: 広島県尾道市_屋外広告物_解説, 自治体: 広島県尾道市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/56764.pdf", メモ: "尾道市屋外広告物条例の解説"}
