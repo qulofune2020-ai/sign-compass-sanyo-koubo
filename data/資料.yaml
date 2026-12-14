@@ -8,9 +8,9 @@
   - {id: 広島県_屋外広告物_申請ページ, 自治体: 広島県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.hiroshima.lg.jp/site/outdoor-sign/okugai-sinsei.html", メモ: "屋外広告物の許可申請（市町の窓口一覧）"}
   - {id: 広島県_屋外広告物_点検参考, 自治体: 広島県, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.pref.hiroshima.lg.jp/uploaded/attachment/564771.pdf", メモ: "安全点検及び点検結果報告について（参考）"}
   - {id: 広島県福山市_屋外広告物_申請ページ, 自治体: 広島県福山市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.fukuyama.hiroshima.jp/soshiki/dobokukanri/246576.html", メモ: "屋外広告物の申請について（様式・窓口）"}
-  - {id: 広島県福山市_屋外広告物_手引き, 自治体: 広島県福山市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukuyama.hiroshima.jp/uploaded/life/395075_2426914_misc.pdf", メモ: "福山市屋外広告物の手引き（2022年度改訂版）"}
-  - {id: 広島県福山市_屋外広告物_安全対策, 自治体: 広島県福山市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukuyama.hiroshima.jp/uploaded/life/395075_2426904_misc.pdf", メモ: "屋外広告物の安全対策の強化について【概要】"}
-  - {id: 広島県福山市_屋外広告物_変更許可見直し, 自治体: 広島県福山市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukuyama.hiroshima.jp/uploaded/life/395075_2429231_misc.pdf", メモ: "屋外広告物変更許可における事務の見直しについて（2026年4月1日から）"}
+  - {id: 広島県福山市_屋外広告物_手引き, 自治体: 広島県福山市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukuyama.hiroshima.jp/uploaded/life/417061_2597211_misc.pdf", メモ: "福山市屋外広告物の手引き（2022年度改訂版）"}
+  - {id: 広島県福山市_屋外広告物_安全対策, 自治体: 広島県福山市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukuyama.hiroshima.jp/uploaded/life/417061_2597201_misc.pdf", メモ: "屋外広告物の安全対策の強化について【概要】"}
+  - {id: 広島県福山市_屋外広告物_変更許可見直し, 自治体: 広島県福山市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukuyama.hiroshima.jp/uploaded/life/417061_2597215_misc.pdf", メモ: "屋外広告物変更許可における事務の見直しについて（2026年4月1日から）"}
   - {id: 広島県広島市_屋外広告物_手引き2-1, 自治体: 広島県広島市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.hiroshima.lg.jp/business/toshikeikaku/1014906/1026836/1026837/1017841.html", メモ: "屋外広告物の手引き 第2章 許可について（その1）"}
   - {id: 広島県広島市_屋外広告物_手引き2-2, 自治体: 広島県広島市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.hiroshima.lg.jp/business/toshikeikaku/1014906/1026836/1026837/1017842.html", メモ: "屋外広告物の手引き 第2章 許可について（その2）"}
   - {id: 広島県広島市_屋外広告物_手引き2-3, 自治体: 広島県広島市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.hiroshima.lg.jp/business/toshikeikaku/1014906/1026836/1026837/1017843.html", メモ: "屋外広告物の手引き 第2章 許可について（その3）"}
@@ -45,7 +45,6 @@
   - {id: 静岡県磐田市_屋外広告物_ページ, 自治体: 静岡県磐田市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.iwata.shizuoka.jp/sangyou_business/kenchiku/1002164.html", メモ: "屋外広告物（磐田市）"}
   - {id: 静岡県磐田市_屋外広告物_手数料, 自治体: 静岡県磐田市, 区分: 屋外広告物, 種別: 一覧, 最初の版で読む: true, url: "https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/002/164/kaiteigotesuuryou.pdf", メモ: "改定後手数料"}
   - {id: 静岡県磐田市_屋外広告物_点検改正, 自治体: 静岡県磐田市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/002/164/tennkenn.pdf", メモ: "静岡県屋外広告物条例施行規則一部改正について"}
-  - {id: 静岡県焼津市_屋外広告物_ページ, 自治体: 静岡県焼津市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.yaizu.lg.jp/g06-001/keikankeikaku/okugai.html", メモ: "屋外広告物について（焼津市）"}
   # ---- 静岡県富士市（富士市屋外広告物条例） ----
   - {id: 静岡県富士市_屋外広告物_更新ページ, 自治体: 静岡県富士市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.fuji.shizuoka.jp/1040070000/p004074.html", メモ: "屋外広告物許可・更新申請について"}
   - {id: 静岡県富士市_屋外広告物_規制内容, 自治体: 静岡県富士市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.fuji.shizuoka.jp/1040070000/p004070.html", メモ: "富士市屋外広告物条例の規制内容"}
@@ -140,7 +139,6 @@
   - {id: 千葉県_屋外広告物_更新申請書, 自治体: 千葉県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.chiba.lg.jp/kouen/tetsuzuki/300/18130-008.html", メモ: "表示（設置）許可更新申請書（第四号様式）"}
   # ---- 千葉県流山市（流山市広告物条例） ----
   - {id: 千葉県流山市_広告物_手続き, 自治体: 千葉県流山市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.nagareyama.chiba.jp/information/1007116/1007365/1019404/1021058.html", メモ: "流山市広告物条例の手続き・様式"}
-  - {id: 千葉県流山市_広告物_規制, 自治体: 千葉県流山市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.nagareyama.chiba.jp/information/1007116/1007365/1019404/1021851.html", メモ: "流山市広告物条例の規制について"}
   - {id: 千葉県流山市_広告物_質疑応答集, 自治体: 千葉県流山市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/022/809/situgioutou20230607.pdf", メモ: "流山市広告物条例 質疑応答集（令和5年6月7日 第3次改訂）"}
   # ---- 大阪府（大阪府屋外広告物条例） ----
   - {id: 大阪府_屋外広告物_てびき, 自治体: 大阪府, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.pref.osaka.lg.jp/documents/2457/r8okugaikoukokubutunotebiki.pdf", メモ: "屋外広告物のてびき（令和8年7月）"}
@@ -408,3 +406,6 @@
   - {id: 福井県福井市_屋外広告物_手引き, 自治体: 福井県福井市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukui.lg.jp/kurasi/koutu/douro/p070942_d/fil/tebiki.pdf", メモ: "福井市屋外広告物条例の手引き"}
   - {id: 福井県福井市_屋外広告物_手数料早見表, 自治体: 福井県福井市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukui.lg.jp/kurasi/koutu/douro/p070942_d/fil/tesuryo.pdf", メモ: "許可手数料早見表（広告板、広告塔、移動広告）"}
   - {id: 福井県福井市_屋外広告物_改正概要, 自治体: 福井県福井市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukui.lg.jp/kurasi/koutu/douro/p070942_d/fil/kaiseiten.pdf", メモ: "施行規則改正（有資格者による安全点検）の概要"}
+  # ---- 香川県高松市：令和9年1月1日改正 ----
+  - {id: 香川県高松市_屋外広告物_手引きR9, 自治体: 香川県高松市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.takamatsu.kagawa.jp/jigyosha/toshikeikaku/okugai/koukoku/jorei.files/270101tebiki.pdf", メモ: "高松市屋外広告物の手引き（令和9年1月改訂、令和9年1月1日から）"}
+  - {id: 香川県高松市_屋外広告物_既存不適格, 自治体: 香川県高松市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.takamatsu.kagawa.jp/jigyosha/toshikeikaku/okugai/koukoku/kizonfuteki.html", メモ: "既存不適格広告物の改修等に係る補助制度"}
