@@ -393,3 +393,18 @@
   - {id: 宮城県仙台市_屋外広告物_許可申請, 自治体: 宮城県仙台市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.sendai.jp/kekan/download/bunyabetsu/kenchiku/machinami/kyoka.html", メモ: "仙台市屋外広告物条例に基づく許可申請等"}
   - {id: 宮城県仙台市_屋外広告物_期間手数料, 自治体: 宮城県仙台市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.sendai.jp/kekan/jigyosha/taisaku/kenchiku/toshikekan/okugai/kokoku/tesuryo.html", メモ: "屋外広告物の許可期間と許可申請審査手数料"}
   - {id: 宮城県仙台市_屋外広告物_期間手数料表, 自治体: 宮城県仙台市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.sendai.jp/kekan/jigyosha/taisaku/kenchiku/toshikekan/okugai/kokoku/documents/koukokubutsutesuryo.pdf", メモ: "屋外広告物の許可期間と許可申請審査手数料"}
+  # ---- 富山県富山市（富山市屋外広告物条例） ----
+  - {id: 富山県富山市_屋外広告物_許可手続き, 自治体: 富山県富山市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.toyama.lg.jp/shisei/machizukuri/1010824/1006701.html", メモ: "屋外広告物の許可（新規・更新）、変更、除却等"}
+  - {id: 富山県富山市_屋外広告物_ガイドブック, 自治体: 富山県富山市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/006/701/2603okugaikoukokubutsuguidebook.pdf", メモ: "富山市屋外広告物ガイドブック"}
+  - {id: 富山県富山市_屋外広告物_更新チェックリスト, 自治体: 富山県富山市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/006/697/checklist_renew_ud.pdf", メモ: "屋外広告物許可申請チェックリスト（更新）"}
+  - {id: 富山県富山市_屋外広告物_資格要件, 自治体: 富山県富山市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.toyama.lg.jp/shisei/machizukuri/1010824/1006711.html", メモ: "屋外広告物管理者及び点検者の資格要件の変更（令和4年4月1日施行）"}
+  # ---- 石川県金沢市（金沢市屋外広告物等に関する条例） ----
+  - {id: 石川県金沢市_屋外広告物_申請書, 自治体: 石川県金沢市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/keikanseisakuka/shinseishodownload/8515.html", メモ: "屋外広告物許可・確認申請書（継続申請の添付書類）"}
+  - {id: 石川県金沢市_屋外広告物_手続き, 自治体: 石川県金沢市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/keikanseisakuka/yokuarushitsumon/signs/3110.html", メモ: "金沢市内で屋外広告物等を掲出する際の手続き"}
+  - {id: 石川県金沢市_屋外広告物_都心軸, 自治体: 石川県金沢市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www4.city.kanazawa.lg.jp/material/files/group/71/toshinjiku.pdf", メモ: "都心軸の屋外広告物（許可申請・届出、更新）"}
+  - {id: 石川県金沢市_屋外広告物_点検報告書記入例, 自治体: 石川県金沢市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www4.city.kanazawa.lg.jp/material/files/group/71/anzentenken_kinyuurei.pdf", メモ: "屋外広告物自己安全点検報告書記入例"}
+  # ---- 福井県福井市（福井市屋外広告物条例） ----
+  - {id: 福井県福井市_屋外広告物_ページ, 自治体: 福井県福井市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.fukui.lg.jp/kurasi/koutu/douro/p070942.html", メモ: "屋外広告物（有資格者による安全点検、手数料と許可期間）"}
+  - {id: 福井県福井市_屋外広告物_手引き, 自治体: 福井県福井市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukui.lg.jp/kurasi/koutu/douro/p070942_d/fil/tebiki.pdf", メモ: "福井市屋外広告物条例の手引き"}
+  - {id: 福井県福井市_屋外広告物_手数料早見表, 自治体: 福井県福井市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukui.lg.jp/kurasi/koutu/douro/p070942_d/fil/tesuryo.pdf", メモ: "許可手数料早見表（広告板、広告塔、移動広告）"}
+  - {id: 福井県福井市_屋外広告物_改正概要, 自治体: 福井県福井市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukui.lg.jp/kurasi/koutu/douro/p070942_d/fil/kaiseiten.pdf", メモ: "施行規則改正（有資格者による安全点検）の概要"}
