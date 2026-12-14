@@ -1,6 +1,7 @@
 import "./globals.css";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { Analytics } from "@vercel/analytics/next";
 import D from "../lib/data.json";
 
 export const metadata = {
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <p>判定は「要確認・注意・問題なさそう」の3段階で、許可の要否や違法かどうかを決めるものではありません。申請書類の作成は行政書士へ。</p>
           <p className="muted">資料の取得日：{取得日.length ? `${取得日[0]}〜${取得日[取得日.length - 1]}` : "—"}（各資料の取得日は出典の欄に表示）</p>
         </footer>
+        <Analytics />
       </body>
     </html>
   );
