@@ -410,3 +410,11 @@
   - {id: 香川県高松市_屋外広告物_手引きR9, 自治体: 香川県高松市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.takamatsu.kagawa.jp/jigyosha/toshikeikaku/okugai/koukoku/jorei.files/270101tebiki.pdf", メモ: "高松市屋外広告物の手引き（令和9年1月改訂、令和9年1月1日から）"}
   - {id: 香川県高松市_屋外広告物_既存不適格, 自治体: 香川県高松市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.takamatsu.kagawa.jp/jigyosha/toshikeikaku/okugai/koukoku/kizonfuteki.html", メモ: "既存不適格広告物の改修等に係る補助制度"}
   - {id: 富山県富山市_屋外広告物_許可期間延長, 自治体: 富山県富山市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.toyama.lg.jp/shisei/machizukuri/1010824/1012230.html", メモ: "一部の屋外広告物の許可期間を延長できるようになりました（令和5年3月1日施行）"}
+  # ---- 徳島県（徳島県屋外広告物条例） ----
+  - {id: 徳島県_屋外広告物_条例と手引き, 自治体: 徳島県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.tokushima.lg.jp/ippannokata/kendozukuri/toshikeikaku/2009082401949/", メモ: "徳島県屋外広告物条例と徳島県屋外広告物の手引き"}
+  - {id: 徳島県_屋外広告物_申請手続き, 自治体: 徳島県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.tokushima.lg.jp/ippannokata/kendozukuri/toshikeikaku/2009082401796/", メモ: "屋外広告物等許可・更新・変更等の許可申請手続き"}
+  - {id: 徳島県_屋外広告物_手引き, 自治体: 徳島県, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.pref.tokushima.lg.jp/file/attachment/1077331.pdf", メモ: "徳島県屋外広告物の手引き（R8.10）"}
+  # ---- 高知県（高知県屋外広告物条例） ----
+  - {id: 高知県_屋外広告物_について, 自治体: 高知県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.kochi.lg.jp/doc/okugai/", メモ: "屋外広告物について"}
+  - {id: 高知県_屋外広告物_許可申請, 自治体: 高知県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.kochi.lg.jp/shinsei_todokede_hojokin/shinsei_todokedeyoshiki/2012100500289/", メモ: "屋外広告物の許可申請（様式）"}
+  - {id: 高知県_屋外広告物_条例改正, 自治体: 高知県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.kochi.lg.jp/doc/2019091000019/", メモ: "高知県屋外広告物条例の一部改正（点検義務）"}

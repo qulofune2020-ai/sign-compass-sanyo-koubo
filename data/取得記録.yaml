@@ -2881,3 +2881,56 @@
     sha256: 341dedd158d0a078ea9574ae42ad7278204a9013e562bd25dacb8b84befb6d87
     サイズ: 28450
     形式: html
+  - id: 徳島県_屋外広告物_条例と手引き
+    url: https://www.pref.tokushima.lg.jp/ippannokata/kendozukuri/toshikeikaku/2009082401949/
+    状態: 取得済み
+    ファイル: 徳島県_屋外広告物_条例と手引き.html
+    取得日: 2026-12-14
+    sha256: 37dd1d4ff8fdd45746a92b95b6a27c4e16267baeec3acac09e0f1cc369237bc4
+    サイズ: 52822
+    形式: html
+  - id: 徳島県_屋外広告物_申請手続き
+    url: https://www.pref.tokushima.lg.jp/ippannokata/kendozukuri/toshikeikaku/2009082401796/
+    状態: 取得済み
+    ファイル: 徳島県_屋外広告物_申請手続き.html
+    取得日: 2026-12-14
+    sha256: 275aeac757a5d965822b95786896bca233f95594a3cdac0cb18155fb105413b1
+    サイズ: 46864
+    形式: html
+  - id: 徳島県_屋外広告物_手引き
+    url: https://www.pref.tokushima.lg.jp/file/attachment/1077331.pdf
+    状態: 取得済み
+    ファイル: 徳島県_屋外広告物_手引き.pdf
+    取得日: 2026-12-14
+    sha256: aef58ce0310ef30d92cce10e063371ad6adb4dce036fedabb496b50847c19b11
+    サイズ: 2718411
+    形式: pdf
+    ページ数: 30
+  - id: 高知県_屋外広告物_について
+    url: https://www.pref.kochi.lg.jp/doc/okugai/
+    最終更新: Thu, 03 Dec 2026 07:43:22 GMT
+    状態: 取得済み
+    ファイル: 高知県_屋外広告物_について.html
+    取得日: 2026-12-14
+    sha256: e91865d015c9c6636724d699618432350a6dbb4825052f4c27cd0785caf0c726
+    サイズ: 34868
+    形式: html
+  - id: 高知県_屋外広告物_許可申請
+    url: https://www.pref.kochi.lg.jp/shinsei_todokede_hojokin/shinsei_todokedeyoshiki/2012100500289/
+    行き着いたURL: https://www.pref.kochi.lg.jp/doc/2012100500289/
+    最終更新: Thu, 03 Dec 2026 07:41:50 GMT
+    状態: 取得済み
+    ファイル: 高知県_屋外広告物_許可申請.html
+    取得日: 2026-12-14
+    sha256: 0d6fdc83348b99381f2201b607d14f05e2b00c7d54d933344bb30e6889d29a0e
+    サイズ: 21002
+    形式: html
+  - id: 高知県_屋外広告物_条例改正
+    url: https://www.pref.kochi.lg.jp/doc/2019091000019/
+    最終更新: Thu, 03 Dec 2026 07:33:53 GMT
+    状態: 取得済み
+    ファイル: 高知県_屋外広告物_条例改正.html
+    取得日: 2026-12-14
+    sha256: 3abb244d6522fb9164b59fcd29c5a44c184f40c81a21ac3155c3cb407d5b2208
+    サイズ: 22453
+    形式: html
