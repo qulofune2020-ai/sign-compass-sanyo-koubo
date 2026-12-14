@@ -3039,3 +3039,31 @@
     サイズ: 4334611
     形式: pdf
     ページ数: 24
+  - id: 千葉県千葉市_屋外広告物_手続き
+    url: https://www.city.chiba.jp/toshi/toshi/keikaku/keikan/okugai/okugai_shinsei2.html
+    最終更新: Fri, 19 Jun 2026 13:00:07 GMT
+    状態: 取得済み
+    ファイル: 千葉県千葉市_屋外広告物_手続き.html
+    取得日: 2026-12-14
+    sha256: 0930ec7670997f3a9e7cebff6662472f4beec87b8cc5ba05778232693b94216b
+    サイズ: 28896
+    形式: html
+  - id: 千葉県千葉市_屋外広告物_条例改正
+    url: https://www.city.chiba.jp/toshi/toshi/keikaku/keikan/okugai/kaisei.html
+    最終更新: Fri, 04 Sep 2026 00:30:34 GMT
+    状態: 取得済み
+    ファイル: 千葉県千葉市_屋外広告物_条例改正.html
+    取得日: 2026-12-14
+    sha256: 2e4e1a80204e7d679cc70d385fb674280bc97153bf5f1a804ef2e09f19510645
+    サイズ: 23994
+    形式: html
+  - id: 千葉県千葉市_屋外広告物_しおり
+    url: https://www.city.chiba.jp/toshi/toshi/keikaku/keikan/okugai/documents/okugaisiorir6.pdf
+    最終更新: Wed, 03 Apr 2024 07:00:52 GMT
+    状態: 取得済み
+    ファイル: 千葉県千葉市_屋外広告物_しおり.pdf
+    取得日: 2026-12-14
+    sha256: eeaece680b5ad6553b7c2918386b3930c9e577f8926b153f42ec36199d4a61a1
+    サイズ: 9722984
+    形式: pdf
+    ページ数: 38

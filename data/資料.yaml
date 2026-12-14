@@ -433,3 +433,7 @@
   # ---- 鹿児島県鹿児島市（鹿児島市屋外広告物条例） ----
   - {id: 鹿児島県鹿児島市_屋外広告物_規制, 自治体: 鹿児島県鹿児島市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.kagoshima.lg.jp/kensetu/toshikeikaku/toshikeikan/machizukuri/kekan/okugai/kokoku.html", メモ: "屋外広告物の規制について"}
   - {id: 鹿児島県鹿児島市_屋外広告物_しおり, 自治体: 鹿児島県鹿児島市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.kagoshima.lg.jp/kensetu/toshikeikaku/toshikeikan/machizukuri/kekan/okugai/documents/shiorir070601_1.pdf", メモ: "鹿児島市屋外広告物のしおり"}
+  # ---- 千葉県千葉市（千葉市屋外広告物条例） ----
+  - {id: 千葉県千葉市_屋外広告物_手続き, 自治体: 千葉県千葉市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.chiba.jp/toshi/toshi/keikaku/keikan/okugai/okugai_shinsei2.html", メモ: "屋外広告物を設置する場合の手続き（新規・改造・更新）"}
+  - {id: 千葉県千葉市_屋外広告物_条例改正, 自治体: 千葉県千葉市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.chiba.jp/toshi/toshi/keikaku/keikan/okugai/kaisei.html", メモ: "千葉市屋外広告物条例の一部改正（安全点検確認書の義務化など）"}
+  - {id: 千葉県千葉市_屋外広告物_しおり, 自治体: 千葉県千葉市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.chiba.jp/toshi/toshi/keikaku/keikan/okugai/documents/okugaisiorir6.pdf", メモ: "千葉市屋外広告物条例のしおり"}
