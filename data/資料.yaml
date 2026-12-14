@@ -409,3 +409,4 @@
   # ---- 香川県高松市：令和9年1月1日改正 ----
   - {id: 香川県高松市_屋外広告物_手引きR9, 自治体: 香川県高松市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.takamatsu.kagawa.jp/jigyosha/toshikeikaku/okugai/koukoku/jorei.files/270101tebiki.pdf", メモ: "高松市屋外広告物の手引き（令和9年1月改訂、令和9年1月1日から）"}
   - {id: 香川県高松市_屋外広告物_既存不適格, 自治体: 香川県高松市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.takamatsu.kagawa.jp/jigyosha/toshikeikaku/okugai/koukoku/kizonfuteki.html", メモ: "既存不適格広告物の改修等に係る補助制度"}
+  - {id: 富山県富山市_屋外広告物_許可期間延長, 自治体: 富山県富山市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.toyama.lg.jp/shisei/machizukuri/1010824/1012230.html", メモ: "一部の屋外広告物の許可期間を延長できるようになりました（令和5年3月1日施行）"}
