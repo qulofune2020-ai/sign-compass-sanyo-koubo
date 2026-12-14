@@ -19,6 +19,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <nav>
               <Link href="/">更新を確かめる</Link>
               <Link href="/hikaku/">市区町村を比べる</Link>
+              <Link href="/ichiran/">一覧表</Link>
             </nav>
           </div>
         </header>
