@@ -2934,3 +2934,108 @@
     sha256: 3abb244d6522fb9164b59fcd29c5a44c184f40c81a21ac3155c3cb407d5b2208
     サイズ: 22453
     形式: html
+  - id: 佐賀県_屋外広告物_ページ
+    url: https://www.pref.saga.lg.jp/kiji00313151/index.html
+    最終更新: Wed, 09 Dec 2026 15:06:08 GMT
+    状態: 取得済み
+    ファイル: 佐賀県_屋外広告物_ページ.html
+    取得日: 2026-12-14
+    sha256: 1028ce66a9fa373bfddfe4d34f04fbd7e0cc5952fbbb56ae6d2f49375c3edd83
+    サイズ: 163128
+    形式: html
+  - id: 佐賀県_屋外広告物_施行規則
+    url: https://www.pref.saga.lg.jp/kiji00313352/3_13352_3_16sikoukisoku20140320.pdf
+    最終更新: Wed, 17 Dec 2025 07:33:24 GMT
+    状態: 取得済み
+    ファイル: 佐賀県_屋外広告物_施行規則.pdf
+    取得日: 2026-12-14
+    sha256: 2dcfa6e2dc92d7a70a165d67de6222e11957d39c8e99adc88587d8f48a96de04
+    サイズ: 517539
+    形式: pdf
+    ページ数: 42
+  - id: 佐賀県_屋外広告物_条例
+    url: https://www.pref.saga.lg.jp/kiji00313352/3_13352_2_15jourei20140320.pdf
+    最終更新: Wed, 17 Dec 2025 07:33:24 GMT
+    状態: 取得済み
+    ファイル: 佐賀県_屋外広告物_条例.pdf
+    取得日: 2026-12-14
+    sha256: dc9b7f8e1f6a97f83bfd11bb97d533b780da0cd5a3214076d93a74b3d69a9129
+    サイズ: 241096
+    形式: pdf
+    ページ数: 19
+  - id: 熊本県_屋外広告物_許可申請
+    url: https://www.pref.kumamoto.jp/soshiki/103/50375.html
+    最終更新: Mon, 14 Dec 2026 01:03:05 GMT
+    状態: 取得済み
+    ファイル: 熊本県_屋外広告物_許可申請.html
+    取得日: 2026-12-14
+    sha256: b530265695fa3c9aaf573632da236c364290831fa56cce53a395df5cec19dffa
+    サイズ: 70506
+    形式: html
+  - id: 熊本県_屋外広告物_運用指針
+    url: https://www.pref.kumamoto.jp/uploaded/attachment/273378.pdf
+    最終更新: Mon, 10 Mar 2025 23:46:35 GMT
+    状態: 取得済み
+    ファイル: 熊本県_屋外広告物_運用指針.pdf
+    取得日: 2026-12-14
+    sha256: 1cb3c27648807e67d0ecc0308168b34771e790744cf2c4fbc095168fcf2f513c
+    サイズ: 1480655
+    形式: pdf
+    ページ数: 35
+  - id: 宮崎県宮崎市_屋外広告物_許可申請
+    url: https://www.city.miyazaki.miyazaki.jp/business/development/notification/363.html
+    最終更新: Sun, 13 Dec 2026 23:10:07 GMT
+    状態: 取得済み
+    ファイル: 宮崎県宮崎市_屋外広告物_許可申請.html
+    取得日: 2026-12-14
+    sha256: 8e431d057337c0514759008c731fd0ab29a3743183a8451188cf3c829aafd59f
+    サイズ: 28442
+    形式: html
+  - id: 宮崎県宮崎市_屋外広告物_手続き書類
+    url: https://www.city.miyazaki.miyazaki.jp/business/development/notification/2017.html
+    最終更新: Sun, 13 Dec 2026 23:10:17 GMT
+    状態: 取得済み
+    ファイル: 宮崎県宮崎市_屋外広告物_手続き書類.html
+    取得日: 2026-12-14
+    sha256: cee0be405b1da9dff34064e20774521dbdc69996a52199ffbfaf2f1ed9db5dfe
+    サイズ: 23121
+    形式: html
+  - id: 宮崎県宮崎市_屋外広告物_点検改正
+    url: https://www.city.miyazaki.miyazaki.jp/fs/7/4/8/0/4/6/_/748046.pdf
+    最終更新: Tue, 21 Feb 2023 02:22:15 GMT
+    状態: 取得済み
+    ファイル: 宮崎県宮崎市_屋外広告物_点検改正.pdf
+    取得日: 2026-12-14
+    sha256: 4e01d2a4620ebb77554d2af701df171ad13ea2b31c5e2ca8333dc487b57b6d46
+    サイズ: 69600
+    形式: pdf
+    ページ数: 1
+  - id: 宮崎県宮崎市_屋外広告物_手数料
+    url: https://www.city.miyazaki.miyazaki.jp/fs/7/3/7/9/2/0/_/737920.pdf
+    最終更新: Tue, 08 Nov 2022 08:18:49 GMT
+    状態: 取得済み
+    ファイル: 宮崎県宮崎市_屋外広告物_手数料.pdf
+    取得日: 2026-12-14
+    sha256: 0bf0f9434d84eadd983a2c7ba2b8c8cca32c011ee98671cb3fa027a4e446ca52
+    サイズ: 2007373
+    形式: pdf
+    ページ数: 36
+  - id: 鹿児島県鹿児島市_屋外広告物_規制
+    url: https://www.city.kagoshima.lg.jp/kensetu/toshikeikaku/toshikeikan/machizukuri/kekan/okugai/kokoku.html
+    最終更新: Sat, 31 Jan 2026 15:08:21 GMT
+    状態: 取得済み
+    ファイル: 鹿児島県鹿児島市_屋外広告物_規制.html
+    取得日: 2026-12-14
+    sha256: e2d7e77efc3c1907228ceea92ee55bbdde9fe2b481d65d07f31b092f04c9f098
+    サイズ: 29991
+    形式: html
+  - id: 鹿児島県鹿児島市_屋外広告物_しおり
+    url: https://www.city.kagoshima.lg.jp/kensetu/toshikeikaku/toshikeikan/machizukuri/kekan/okugai/documents/shiorir070601_1.pdf
+    最終更新: Wed, 04 Jun 2025 08:30:03 GMT
+    状態: 取得済み
+    ファイル: 鹿児島県鹿児島市_屋外広告物_しおり.pdf
+    取得日: 2026-12-14
+    sha256: 45f2b2451090d9ca36557f0c14d57bbe8e8b10728333287a626b67e1134f6ac2
+    サイズ: 4334611
+    形式: pdf
+    ページ数: 24

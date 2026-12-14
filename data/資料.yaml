@@ -418,3 +418,18 @@
   - {id: 高知県_屋外広告物_について, 自治体: 高知県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.kochi.lg.jp/doc/okugai/", メモ: "屋外広告物について"}
   - {id: 高知県_屋外広告物_許可申請, 自治体: 高知県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.kochi.lg.jp/shinsei_todokede_hojokin/shinsei_todokedeyoshiki/2012100500289/", メモ: "屋外広告物の許可申請（様式）"}
   - {id: 高知県_屋外広告物_条例改正, 自治体: 高知県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.kochi.lg.jp/doc/2019091000019/", メモ: "高知県屋外広告物条例の一部改正（点検義務）"}
+  # ---- 佐賀県（佐賀県屋外広告物条例） ----
+  - {id: 佐賀県_屋外広告物_ページ, 自治体: 佐賀県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.saga.lg.jp/kiji00313151/index.html", メモ: "屋外広告物（申請書様式等）"}
+  - {id: 佐賀県_屋外広告物_施行規則, 自治体: 佐賀県, 区分: 屋外広告物, 種別: 条例, 最初の版で読む: true, url: "https://www.pref.saga.lg.jp/kiji00313352/3_13352_3_16sikoukisoku20140320.pdf", メモ: "佐賀県屋外広告物条例施行規則（県掲載PDF）"}
+  - {id: 佐賀県_屋外広告物_条例, 自治体: 佐賀県, 区分: 屋外広告物, 種別: 条例, 最初の版で読む: true, url: "https://www.pref.saga.lg.jp/kiji00313352/3_13352_2_15jourei20140320.pdf", メモ: "佐賀県屋外広告物条例（県掲載PDF）"}
+  # ---- 熊本県（熊本県屋外広告物条例） ----
+  - {id: 熊本県_屋外広告物_許可申請, 自治体: 熊本県, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.pref.kumamoto.jp/soshiki/103/50375.html", メモ: "屋外広告物の許可申請について"}
+  - {id: 熊本県_屋外広告物_運用指針, 自治体: 熊本県, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.pref.kumamoto.jp/uploaded/attachment/273378.pdf", メモ: "熊本県屋外広告物条例の運用指針"}
+  # ---- 宮崎県宮崎市（宮崎市屋外広告物条例） ----
+  - {id: 宮崎県宮崎市_屋外広告物_許可申請, 自治体: 宮崎県宮崎市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.miyazaki.miyazaki.jp/business/development/notification/363.html", メモ: "屋外広告物条例に基づく許可申請"}
+  - {id: 宮崎県宮崎市_屋外広告物_手続き書類, 自治体: 宮崎県宮崎市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.miyazaki.miyazaki.jp/business/development/notification/2017.html", メモ: "屋外広告物に関する手続き書類"}
+  - {id: 宮崎県宮崎市_屋外広告物_点検改正, 自治体: 宮崎県宮崎市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.miyazaki.miyazaki.jp/fs/7/4/8/0/4/6/_/748046.pdf", メモ: "条例・施行規則改正内容（点検義務の明文化、点検報告書、点検時期）"}
+  - {id: 宮崎県宮崎市_屋外広告物_手数料, 自治体: 宮崎県宮崎市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.miyazaki.miyazaki.jp/fs/7/3/7/9/2/0/_/737920.pdf", メモ: "許可申請手数料と許可期間（令和4年9月）"}
+  # ---- 鹿児島県鹿児島市（鹿児島市屋外広告物条例） ----
+  - {id: 鹿児島県鹿児島市_屋外広告物_規制, 自治体: 鹿児島県鹿児島市, 区分: 屋外広告物, 種別: ページ, 最初の版で読む: true, url: "https://www.city.kagoshima.lg.jp/kensetu/toshikeikaku/toshikeikan/machizukuri/kekan/okugai/kokoku.html", メモ: "屋外広告物の規制について"}
+  - {id: 鹿児島県鹿児島市_屋外広告物_しおり, 自治体: 鹿児島県鹿児島市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.kagoshima.lg.jp/kensetu/toshikeikaku/toshikeikan/machizukuri/kekan/okugai/documents/shiorir070601_1.pdf", メモ: "鹿児島市屋外広告物のしおり"}
