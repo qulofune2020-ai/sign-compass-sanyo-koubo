@@ -439,3 +439,5 @@
   - {id: 千葉県千葉市_屋外広告物_しおり, 自治体: 千葉県千葉市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.chiba.jp/toshi/toshi/keikaku/keikan/okugai/documents/okugaisiorir6.pdf", メモ: "千葉市屋外広告物条例のしおり"}
   # ---- 山梨県（山梨県屋外広告物条例）：手で保存 ----
   - {id: 山梨県_屋外広告物_手引き, 自治体: 山梨県, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.pref.yamanashi.jp/documents/24769/tebiki.pdf", メモ: "屋外広告物の手引き（県サイトはボット対策で取れず、ペリーが手で保存）"}
+  # ---- 福岡県福岡市（福岡市屋外広告物条例）：手で保存・画像だけのPDFのためOCR ----
+  - {id: 福岡県福岡市_屋外広告物_手びき, 自治体: 福岡県福岡市, 区分: 屋外広告物, 種別: 手引き, 最初の版で読む: true, url: "https://www.city.fukuoka.lg.jp/jutaku-toshi/toshikeikan/okugaikoukokubutsu/documents/tebiki300409.pdf", メモ: "福岡市屋外広告物の手びき（令和8年10月）。市サイトはボット対策で取れず、ペリーが手で保存。文字は画像だけ"}
