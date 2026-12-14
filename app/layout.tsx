@@ -6,6 +6,7 @@ import D from "../lib/data.json";
 export const metadata = {
   title: "Sign Compass 更新版",
   description: "看板の許可を更新するときのチェック。市区町村と看板の仕様から、更新で確かめることを出典つきで出す",
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

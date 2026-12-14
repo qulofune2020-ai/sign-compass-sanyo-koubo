@@ -4,6 +4,7 @@
 import { useMemo, useState } from "react";
 import D0 from "../../lib/data.json";
 import { 判定する } from "../../lib/hantei-core.mjs";
+import Kurofune from "../Kurofune";
 
 const D = D0 as any;
 const 列 = ["窓口", "許可期間と更新", "点検報告", "管理者", "手数料", "板面替え", "旧基準の看板"];
@@ -42,7 +43,7 @@ export default function Ichiran() {
     const 頭 = ["都道府県", "市区町村", "条例", ...列.flatMap((k) => [`${列の名前[k]}_判定`, `${列の名前[k]}_理由`])];
     const q = (s: any) => `"${String(s ?? "").replace(/"/g, '""')}"`;
     const 行 = 見える.map((r: any) => [r.県, r.表示名, r.条例, ...列.flatMap((k) => [k === "窓口" ? "情報" : r.セル[k]?.判定 === "該当なし" ? "該当なし" : r.セル[k]?.判定 ?? "", r.セル[k]?.理由 ?? ""])]);
-    const 注 = [`# 看板の仕様：${種類}・${面積}㎡・高さ4m超=${高さ}・板面替え=${板面}。公開資料をもとにした目安です。申請前に必ず窓口で確認してください。`];
+    const 注 = [`# 看板の仕様：${種類}・${面積}㎡・高さ4m超=${高さ}・板面替え=${板面}。公開資料をもとにした目安です。申請前に必ず窓口で確認してください。申請書類の作成はクロフネ行政書士事務所（048-606-4733・https://license.qulofune-office.jp/）へ。`];
     const blob = new Blob(["﻿" + [...注, [頭, ...行].map((x) => x.map(q).join(",")).join("\n")].join("\n")], { type: "text/csv" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
@@ -97,6 +98,7 @@ export default function Ichiran() {
         </table>
       </div>
       <p className="muted small">注意＝資料に決まりがある点／要確認＝資料で決まらない点（窓口に電話で確認）／問題なさそう＝資料の上では当たらなさそうな点／－＝この仕様では関係しない点。出典は「更新を確かめる」で市区町村を選ぶと見られます。</p>
+      <Kurofune />
     </div>
   );
 }

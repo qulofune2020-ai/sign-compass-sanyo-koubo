@@ -2,6 +2,7 @@
 // 市町村を比べる：観点を1つ選ぶと、収録済みの自治体の記録が横に並ぶ。
 import { useState } from "react";
 import D0 from "../../lib/data.json";
+import Kurofune from "../Kurofune";
 
 const D = D0 as any;
 // 収録済みの自治体（記録のある自治体）を、都道府県の条例 → 市の独自条例 の順に並べる
@@ -56,6 +57,7 @@ export default function Hikaku() {
         })}
       </div>
       <p className="small">窓口に電話で聞く文：{観点.電話で聞く文}</p>
+      <Kurofune />
     </div>
   );
 }
