@@ -2963,6 +2963,30 @@
     サイズ: 241096
     形式: pdf
     ページ数: 19
+  - id: 佐賀県_屋外広告物_条例_例規集
+    url: https://www1.g-reiki.net/pref.saga/reiki_kana/kana_default.html
+    状態: 手で保存
+    ファイル: 佐賀県_屋外広告物_条例_例規集.html
+    取得日: 2026-12-14
+    sha256: 189cfd57cb9d39a48d152b93b1ddfc5f27940588c0b3ce1acc038764e415fd4c
+    サイズ: 245263
+    形式: html
+  - id: 佐賀県_屋外広告物_施行規則_例規集
+    url: https://www1.g-reiki.net/pref.saga/reiki_kana/kana_default.html
+    状態: 手で保存
+    ファイル: 佐賀県_屋外広告物_施行規則_例規集.html
+    取得日: 2026-12-14
+    sha256: ab64f8a4f842016e091a5a5d2f1e3bcf8753c211b0b88907f32505ce6a8d247f
+    サイズ: 262310
+    形式: html
+  - id: 佐賀県_屋外広告物_特例規則
+    url: https://www1.g-reiki.net/pref.saga/reiki_kana/kana_default.html
+    状態: 手で保存
+    ファイル: 佐賀県_屋外広告物_特例規則.html
+    取得日: 2026-12-14
+    sha256: b176dc018b768461fd9e75595aa6ada31f5830371ecc61e0a9dba3945bf9c227
+    サイズ: 33018
+    形式: html
   - id: 熊本県_屋外広告物_許可申請
     url: https://www.pref.kumamoto.jp/soshiki/103/50375.html
     最終更新: Mon, 14 Dec 2026 01:03:05 GMT
